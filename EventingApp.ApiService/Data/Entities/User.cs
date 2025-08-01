@@ -1,0 +1,13 @@
+﻿using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.AspNetCore.Identity;
+
+namespace EventingApp.ApiService.Data.Entities;
+
+[Table("users")]
+public class User : IdentityUser<Guid>   //to declare primary key datatype in parameters
+{
+    public  string Name { get; set; }
+    public   string Address { get; set; }
+    public ICollection<Attendee> Attendees { get; set; } = new List<Attendee>();
+    public ICollection<Event> Events { get; set; } = new List<Event>();
+}

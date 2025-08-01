@@ -1,0 +1,12 @@
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\bin\Debug\net9.0\EventingApp.ServiceDefaults.deps.json
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\bin\Debug\net9.0\EventingApp.ServiceDefaults.dll
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\bin\Debug\net9.0\EventingApp.ServiceDefaults.pdb
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.AssemblyInfo.cs
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.dll
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\refint\EventingApp.ServiceDefaults.dll
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\EventingApp.ServiceDefaults.pdb
+C:\Users\omsha\RiderProjects\EventingApp\EventingApp.ServiceDefaults\obj\Debug\net9.0\ref\EventingApp.ServiceDefaults.dll
